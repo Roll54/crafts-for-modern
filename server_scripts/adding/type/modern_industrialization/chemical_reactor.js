@@ -574,7 +574,6 @@ event.recipes.modern_industrialization.chemical_reactor(32, 200)
 .fluidIn("500x sophisticatedcore:xp_still")
 .fluidIn("500x modern_industrialization:sulfuric_acid")
 .fluidOut("500x roll_mod:sculk")
-})
     
 event.recipes.modern_industrialization.chemical_reactor(32, 300)
 .fluidIn("500x modern_industrialization:phenol")
@@ -598,4 +597,3 @@ event.recipes.modern_industrialization.chemical_reactor(128, 400)
           "mi_tweaks:voltage": {
             "voltage": "hv"
           }})
-})
