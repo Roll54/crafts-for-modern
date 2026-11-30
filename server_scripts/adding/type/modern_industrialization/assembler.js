@@ -1608,7 +1608,7 @@ event.recipes.modern_industrialization.assembler(32, 200)
   .itemIn("2x minecraft:echo_shard")
   .itemIn("#c:tools/knife", 0.0)
   .itemIn("#c:tools/shears", 0.0)
-  .fluidIn("1000x modern_industrialization:blood")
+  .fluidIn("1000x roll_mod:sculk")
   .itemOut("createcybernetics:wetware_sculklungs");
 
 event.recipes.modern_industrialization.assembler(32, 200)
@@ -1706,7 +1706,7 @@ event.recipes.modern_industrialization.assembler(32, 200)
   .itemIn("4x roll_mod:skulk_spores")
   .itemIn("#c:tools/knife", 0.0)
   .itemIn("#c:tools/shears", 0.0)
-  .fluidIn("1000x modern_industrialization:blood")
+  .fluidIn("1000x roll_mod:sculk")
   .itemOut("createcybernetics:wetware_sculkheart");
 
 event.recipes.modern_industrialization.assembler(32, 200)
@@ -1715,7 +1715,7 @@ event.recipes.modern_industrialization.assembler(32, 200)
   .itemIn("2x roll_mod:skulk_spores")
   .itemIn("#c:tools/knife", 0.0)
   .itemIn("#c:tools/shears", 0.0)
-  .fluidIn("1000x modern_industrialization:blood")
+  .fluidIn("1000x roll_mod:sculk")
   .itemOut("createcybernetics:wetware_wardenantlers");
 
 event.recipes.modern_industrialization.assembler(16, 200)
