@@ -562,7 +562,6 @@ event.recipes.modern_industrialization.chemical_reactor(128, 100)
             "voltage": "ev"
           }});
 
-// Адреналін (епінефрин): хлорування ароматики + аміноалкілювання (спрощено)
 event.recipes.modern_industrialization.chemical_reactor(32, 400)
 .fluidIn("500x modern_industrialization:benzene")
 .fluidIn("250x modern_industrialization:chlorine")
@@ -570,7 +569,13 @@ event.recipes.modern_industrialization.chemical_reactor(32, 400)
 .itemIn("1x #c:dusts/salt")
 .fluidOut("500x modern_industrialization:adrenaline")
 
-// Гербіцид 2-го рівня (за мотивами 2,4-Д): фенол + хлор + оцтова кислота
+event.recipes.modern_industrialization.chemical_reactor(32, 200)
+.itemIn("4x minecraft:sculk")
+.fluidIn("500x sophisticatedcore:xp_still")
+.fluidIn("500x modern_industrialization:sulfuric_acid")
+.fluidOut("500x roll_mod:sculk")
+})
+    
 event.recipes.modern_industrialization.chemical_reactor(32, 300)
 .fluidIn("500x modern_industrialization:phenol")
 .fluidIn("1000x modern_industrialization:chlorine")
@@ -582,7 +587,6 @@ event.recipes.modern_industrialization.chemical_reactor(32, 300)
             "voltage": "mv"
           }})
 
-// Гербіцид 3-го рівня (за мотивами гліфосату): метанол + аміак + фосфорна кислота
 event.recipes.modern_industrialization.chemical_reactor(128, 400)
 .fluidIn("500x modern_industrialization:methanol")
 .fluidIn("500x modern_industrialization:ammonia")
