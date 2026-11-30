@@ -597,3 +597,4 @@ event.recipes.modern_industrialization.chemical_reactor(128, 400)
           "mi_tweaks:voltage": {
             "voltage": "hv"
           }})
+})
