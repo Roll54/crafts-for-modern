@@ -8,8 +8,8 @@ ServerEvents.recipes(event => {
             "SQABCDEQS",
             "SQFGHIJQS",
             "SQKLMNOQS",
-            "SQPQRSTQS",
-            "SQUVWXYQS",
+            "SQPRTUVQS",
+            "SQWXYZ1QS",
             "SQQQQQQQS",
             "SSSSSSSSS"
         ],
