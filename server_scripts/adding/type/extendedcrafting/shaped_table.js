@@ -43,7 +43,7 @@ ServerEvents.recipes(event => {
             "1": { item: "roll_mod:beheading_module_iii" }
         },
         result: {
-            id: "ВКАЖІТЬ_ТУТ_ID_ПРЕДМЕТА",
+            id: "roll_mod:nonub",
             count: 1
         }
     })
