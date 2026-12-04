@@ -41,8 +41,7 @@ ServerEvents.recipes(event => {
         'railcraft:creative_locomotive',
         'railcraft:steel_boots','railcraft:steel_axe','railcraft:steel_pickaxe','railcraft:steel_shovel','railcraft:steel_hoe',
         'railcraft:steel_sword','railcraft:steel_helmet','railcraft:steel_chestplate','railcraft:steel_leggings',
-        ...tank
-    ]
+    ].concat(tank)
 
     items.forEach(id => {
         event.remove({ output: id })

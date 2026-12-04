@@ -3663,7 +3663,6 @@ event.recipes.modern_industrialization.assembler(8, 200)
       .itemOut(`1x sophisticatedstorage:${tank}`)
 })
 
-<<<<<<< Updated upstream
 event.recipes.modern_industrialization.assembler(16, 200)
     .itemIn("1x createcybernetics:wetware_sculkheart")
     .itemIn("6x modern_industrialization:digital_circuit")
@@ -3673,7 +3672,7 @@ event.recipes.modern_industrialization.assembler(16, 200)
     .itemIn("8x modern_industrialization:annealed_copper_fine_wire")
     .fluidIn("1000x roll_mod:sculk")
     .itemOut("1x roll_mod:heartupgrade_sculk_regeneration");
-=======
+
 // EV теплиця (roll_mod)
 event.recipes.modern_industrialization.assembler(64, 400)
   .itemIn("1x modern_industrialization:highly_advanced_machine_hull")
@@ -3685,16 +3684,4 @@ event.recipes.modern_industrialization.assembler(64, 400)
   .itemIn("4x #c:glass_blocks")
   .itemOut("1x roll_mod:ev_greenhouse")
 
-// Сердечний апгрейд: регенерація скалку
-event.recipes.modern_industrialization.assembler(16, 200)
-  .itemIn("1x createcybernetics:wetware_sculkheart")
-  .itemIn("6x modern_industrialization:digital_circuit")
-  .itemIn("8x modern_industrialization:annealed_copper_fine_wire")
-  .itemIn("2x minecraft:echo_shard")
-  .itemIn("2x roll_mod:skulk_spores")
-  .itemIn("2x modern_industrialization:advanced_pump")
-  .fluidIn("500x roll_mod:sculk")
-  .itemOut("1x roll_mod:heartupgrade_sculk_regeneration")
-
->>>>>>> Stashed changes
 })
