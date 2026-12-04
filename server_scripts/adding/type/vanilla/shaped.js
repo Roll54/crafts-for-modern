@@ -1852,7 +1852,7 @@ event.shaped(
     {
         B: 'modern_industrialization:bronze_gear',
         D: 'minecraft:chiseled_bookshelf',
-        C: 'minecraft:waxed_copper_bulb',
+        C: 'modern_industrialization:item_pipe',
         A: 'roll_mod:treated_plate'
     }
   )
