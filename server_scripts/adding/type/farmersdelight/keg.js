@@ -74,7 +74,7 @@ ServerEvents.recipes(event => {
       },
       experience: 1.0,
       ingredients: [
-        { tag: "c:dusts/salt" },
+        { item: "modern_industrialization:salt_tiny_dust" },
         { item: "modern_industrialization:yeast_tiny_dust" },
         { item: "modern_industrialization:yeast_tiny_dust" }
       ],
