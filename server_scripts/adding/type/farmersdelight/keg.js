@@ -1,32 +1,27 @@
+// Brewin' and Chewin' keg recipes, through roll_mod's KubeJS schemas (event.recipes.brewinandchewin.*),
+// built like Modern Industrialization's: inputs and outputs are chained (itemIn, fluidIn, itemOut, fluidOut).
+// See roll_mod docs/kubejs-brewinandchewin.md for every method.
 ServerEvents.recipes(event => {
-  event.custom({
-    type: "brewinandchewin:fermenting",
-    base_fluid: { amount: 1000, ingredient: { tag: "c:water" }, unit: "millibuckets" },
-    experience: 1.0,
-    ingredients: [
-      { item: "roll_mod:hops_leaf" },
-      { item: "roll_mod:hops_leaf" },
-      { item: "minecraft:brown_mushroom" }
-    ],
-    result: { amount: 1000, id: "brewinandchewin:beer" },
-    unit: "millibuckets"
-  }).id("kubejs:fermenting/beer")
+  const keg = event.recipes.brewinandchewin
 
-  const alcohols = ["vodka", "beer", "rice_wine", "egg_grog"]
+  keg.fermenting()
+    .itemIn('2x roll_mod:hops_leaf')
+    .itemIn('minecraft:brown_mushroom')
+    .fluidIn('#c:water') // 1000 mB
+    .fluidOut(Fluid.of('brewinandchewin:beer', 1000))
+    .experience(1)
+    .id('kubejs:fermenting/beer')
+
+  const alcohols = ['vodka', 'beer', 'rice_wine', 'egg_grog']
 
   alcohols.forEach(name => {
-    event.custom({
-      type: "brewinandchewin:fermenting",
-      base_fluid: { amount: 1000, ingredient: { fluid: `brewinandchewin:${name}` }, unit: "millibuckets" },
-      experience: 1.0,
-      ingredients: [
-        { tag: "c:dusts/salt" },
-        { item: "modern_industrialization:yeast_tiny_dust" },
-        { item: "modern_industrialization:yeast_tiny_dust" }
-      ],
-      result: { amount: 1000, id: "modern_industrialization:acetic_acid" },
-      temperature: 5,
-      unit: "millibuckets"
-    }).id(`kubejs:fermenting/acetic_acid_from_${name}`)
+    keg.fermenting()
+      .itemIn('#c:dusts/salt')
+      .itemIn('2x modern_industrialization:yeast_tiny_dust')
+      .fluidIn(`brewinandchewin:${name}`, 1000)
+      .fluidOut(Fluid.of('modern_industrialization:acetic_acid', 1000))
+      .temperature(5)
+      .experience(1)
+      .id(`kubejs:fermenting/acetic_acid_from_${name}`)
   })
 })

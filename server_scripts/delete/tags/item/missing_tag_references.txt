@@ -1,0 +1,36 @@
+Missing tag references: what they break and how they are patched
+================================================================
+
+When a tag lists an item that does not exist, Minecraft does not skip that
+one entry: it drops the whole tag, and every tag that includes it with "#".
+The server log shows it as:
+
+  Couldn't load tag <tag> as it is missing following references:
+      <item> (from mod/<mod>)
+
+Another mod or datapack cannot take an entry out of a tag (a tag file can
+only add, or replace the whole tag). KubeJS can: ServerEvents.tags runs on
+the raw entries before Minecraft checks them, so event.remove(tag, id)
+removes a dead id even though the item does not exist.
+
+Patched (live server log, 2026-12-05)
+-------------------------------------
+
+c:foods/soup  ->  no_mans_delight:stuffed_venison  (from No Man's Delight)
+  The item is not registered, so c:foods/soup failed and c:foods with it
+  (neoforge's c:foods includes #c:foods/soup). With c:foods missing, every
+  mod and recipe that checks c:foods saw no food at all, roll_mod's own
+  food tags included.
+  Fix: no_mans_delight.js removes the entry.
+  Remove the patch once No Man's Delight registers the item or drops it
+  from the tag (the error is gone from the log without the script).
+
+Finding new ones
+----------------
+
+  grep -A3 "Couldn't load tag" logs/latest.log
+
+Each indented line under a message is one dead entry, with the mod that
+added it. A line starting with "#" is a tag that failed itself: fix that
+tag's entry and the parent loads again. Add each dead id to a remove in
+the matching server_scripts/delete/tags/<registry>/<mod>.js and list it here.

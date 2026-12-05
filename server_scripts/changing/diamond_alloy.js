@@ -11,9 +11,6 @@ ServerEvents.recipes(event => {
     'minecraft:diamond_shovel',
     'minecraft:diamond_sword',
     'minecraft:diamond_hoe',
-    'cosmeticarmoursmod:true_diamond_crown_helmet',
-    'cosmeticarmoursmod:diamond_tiara_helmet',
-    'cosmeticarmoursmod:diamond_halo_helmet',
     'tide:diamond_fishing_rod',
     'farmersdelight:diamond_knife',
     'modern_industrialization:steam_mining_drill',
@@ -24,9 +21,6 @@ ServerEvents.recipes(event => {
     event.replaceInput({ output: item },
       'minecraft:diamond', 'roll_mod:diamond_alloy_plate')
   })
-
-  event.replaceInput({ output: 'cosmeticarmoursmod:diamond_halo_helmet' },
-    'cosmeticarmoursmod:diamond_shard', 'roll_mod:diamond_alloy_ingot')
 
   event.replaceInput({ output: 'modern_industrialization:diamond_hammer' },
     'modern_industrialization:diamond_large_plate', 'roll_mod:diamond_alloy_large_plate')
