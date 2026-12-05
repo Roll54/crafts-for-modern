@@ -149,6 +149,12 @@ ServerEvents.recipes(event => {
       .itemIn("1x modern_industrialization:electric_mixer")
       .itemOut("1x roll_mod:large_mixer")
 
+    event.recipes.modern_industrialization.assembler(2, 200)
+    .itemIn("8x roll_mod:gravi_engine_mk_1")
+    .itemIn("4x modern_industrialization:sodium_battery")
+    .itemIn("16x modern_industrialization:titanium_curved_plate")
+    .itemOut("1x roll_mod:bodyupgrade_aerial_mining")
+
     event.recipes.modern_industrialization.assembler(16, 200)
       .itemIn("3x roll_mod:highly_advanced_large_motor")
       .itemIn("3x roll_mod:highly_advanced_large_pump")
@@ -722,15 +728,7 @@ ServerEvents.recipes(event => {
       .itemIn("6x hostile_neural_industrialization:prediction_machine_casing")
       .itemOut("1x hostile_neural_industrialization:large_loot_fabricator")
 
-    event.recipes.modern_industrialization.assembler(16, 200)
-      .itemIn("1x modern_industrialization:osmiridium_tank")
-      .itemIn("1x modern_industrialization:quantum_machine_hull")
-      .itemOut("1x roll_mod:iv_fluid_input_hatch")      
-
-    event.recipes.modern_industrialization.assembler(16, 200)
-      .itemIn("1x modern_industrialization:quantum_machine_hull")
-      .itemIn("1x modern_industrialization:osmiridium_tank")
-      .itemOut("1x roll_mod:iv_fluid_output_hatch")  
+    // IV рідинні люки — разом із предметними, див. «Люки й шлюзи roll_mod рівня IV».
 
     event.recipes.modern_industrialization.assembler(16, 200)
       .itemIn("8x modern_industrialization:simulation_composite_plate")
@@ -1048,7 +1046,7 @@ event.recipes.modern_industrialization.assembler(64, 200)
   .itemIn("16x modern_industrialization:platinum_wire")
   .itemIn("8x modern_industrialization:advanced_motor")
   .itemIn("2x modern_industrialization:chrome_vanadium_steel_gear")
-  .itemOut("1x mi_tweaks:maceration_tower")
+  .itemOut("1x roll_mod:maceration_tower")
 
 event.recipes.modern_industrialization.assembler(64, 600)
   .itemIn("4x roll_mod:energium_laser")
@@ -1073,7 +1071,7 @@ event.recipes.modern_industrialization.assembler(16, 200)
   .itemIn("1x modern_industrialization:centrifuge")
   .itemIn("12x modern_industrialization:enderium_plate")
   .itemIn("16x modern_industrialization:platinum_wire")
-  .itemOut("1x mi_tweaks:maelstrom")
+  .itemOut("1x roll_mod:maelstrom")
 
 event.recipes.modern_industrialization.assembler(16, 200)
   .itemIn("6x modern_industrialization:advanced_pump")
@@ -1092,7 +1090,7 @@ event.recipes.modern_industrialization.assembler(16, 200)
   .itemIn("1x modern_industrialization:electrolyzer")
   .itemIn("12x modern_industrialization:enderium_plate")
   .itemIn("16x modern_industrialization:platinum_wire")
-  .itemOut("1x mi_tweaks:large_electrolyzer")
+  .itemOut("1x roll_mod:large_electrolyzer")
 
 event.recipes.modern_industrialization.assembler(16, 200)
   .itemIn("4x modern_industrialization:aluminum_plate")
@@ -1110,9 +1108,10 @@ event.recipes.modern_industrialization.assembler(16, 200)
   .itemOut("1x roll_mod:solar_panel_3")
 
 event.recipes.modern_industrialization.assembler(16, 200)
-  .itemIn("4x roll_mod:standard_chip_pmic")
+  .itemIn("4x #roll_mod:pmic_chips")
   .itemIn("4x modern_industrialization:digital_circuit")
   .itemIn("2x roll_mod:solar_panel_3")
+  .itemIn("3x roll_mod:sunnarium_glass_mk2")
   .itemIn("1x modern_industrialization:advanced_machine_hull")
   .itemIn("2x modern_industrialization:stainless_steel_large_plate")
   .itemIn("4x modern_industrialization:large_pump")
@@ -1372,7 +1371,7 @@ event.recipes.modern_industrialization.assembler(8, 600)
 event.recipes.modern_industrialization.assembler(16, 200)
   .itemIn("2x roll_mod:redstone_tube")
   .itemIn("2x modern_industrialization:analog_circuit_board")
-  .itemIn("1x roll_mod:standard_chip_pmic")
+  .itemIn("1x #roll_mod:pmic_chips")
   .itemIn("3x modern_industrialization:capacitor")
   .fluidIn("100x modern_industrialization:soldering_alloy")
   .itemOut("6x modern_industrialization:analog_circuit")
@@ -1609,7 +1608,7 @@ event.recipes.modern_industrialization.assembler(32, 200)
   .itemIn("2x minecraft:echo_shard")
   .itemIn("#c:tools/knife", 0.0)
   .itemIn("#c:tools/shears", 0.0)
-  .fluidIn("1000x modern_industrialization:blood")
+  .fluidIn("1000x roll_mod:sculk")
   .itemOut("createcybernetics:wetware_sculklungs");
 
 event.recipes.modern_industrialization.assembler(32, 200)
@@ -1707,7 +1706,7 @@ event.recipes.modern_industrialization.assembler(32, 200)
   .itemIn("4x roll_mod:skulk_spores")
   .itemIn("#c:tools/knife", 0.0)
   .itemIn("#c:tools/shears", 0.0)
-  .fluidIn("1000x modern_industrialization:blood")
+  .fluidIn("1000x roll_mod:sculk")
   .itemOut("createcybernetics:wetware_sculkheart");
 
 event.recipes.modern_industrialization.assembler(32, 200)
@@ -1716,7 +1715,7 @@ event.recipes.modern_industrialization.assembler(32, 200)
   .itemIn("2x roll_mod:skulk_spores")
   .itemIn("#c:tools/knife", 0.0)
   .itemIn("#c:tools/shears", 0.0)
-  .fluidIn("1000x modern_industrialization:blood")
+  .fluidIn("1000x roll_mod:sculk")
   .itemOut("createcybernetics:wetware_wardenantlers");
 
 event.recipes.modern_industrialization.assembler(16, 200)
@@ -2526,7 +2525,7 @@ event.recipes.modern_industrialization.assembler(32, 200)
   .itemIn("4x modern_industrialization:advanced_motor")
   .itemIn("4x modern_industrialization:digital_circuit")
   .itemIn("1x modern_industrialization:chemical_reactor")
-  .itemOut("1x mi_tweaks:large_chemical_reactor")
+  .itemOut("1x roll_mod:large_chemical_reactor")
 
 event.recipes.modern_industrialization.assembler(32, 200)
   .itemIn("1x modern_industrialization:diode")
@@ -2996,7 +2995,7 @@ event.recipes.modern_industrialization.assembler(32, 100)
   .itemIn("1x modern_industrialization:highly_advanced_machine_hull")
   .itemIn("1x modern_industrialization:circuit_assembler")
   .fluidIn("1000x modern_industrialization:polyvinyl_chloride")
-  .itemOut("1x modern_industrialization:photolithographer")
+  .itemOut("1x roll_mod:photolithographer")
 
 event.recipes.modern_industrialization.assembler(32, 100)
 .itemIn("3x minecraft:stone")
@@ -3007,7 +3006,7 @@ event.recipes.modern_industrialization.assembler(32, 100)
 .itemIn("2x modern_industrialization:electrum_cable")
 .itemIn("2x modern_industrialization:electronic_circuit")
 .itemIn("1x roll_mod:energium_large_dirty_crystal")
-.itemIn("1x roll_mod:standard_chip_pmic")
+.itemIn("1x #roll_mod:pmic_chips")
 .itemOut("1x roll_mod:energium_battery")
 
 event.recipes.modern_industrialization.assembler(32, 400)
@@ -3022,7 +3021,6 @@ event.recipes.modern_industrialization.assembler(32, 1600)
 .itemIn("8x modern_industrialization:blastproof_alloy_plate")
 .itemIn("8x modern_industrialization:netherite_plate")
 .itemIn("4x roll_mod:gravi_engine_mk_1")
-.itemIn("1x roll_mod:lapotron_battery_t1")
 .itemIn("1x roll_mod:lapotron_battery_t1")
 .itemOut("1x roll_mod:multi_protecting_gravi_chestplate")
 
@@ -3123,7 +3121,7 @@ event.recipes.modern_industrialization.assembler(16, 100)
 event.recipes.modern_industrialization.assembler(32, 200)
 .itemIn("32x modern_industrialization:stainless_steel_blade")
 .itemIn("8x modern_industrialization:polytetrafluoroethylene_plate")
-.itemIn("4x roll_mod:standard_chip_pmic")
+.itemIn("4x #roll_mod:pmic_chips")
 .itemIn("2x modern_industrialization:electronic_circuit")
 .itemIn("1x roll_mod:amethyst_oscillator")
 .itemIn("1x roll_mod:energium_battery")
@@ -3132,7 +3130,7 @@ event.recipes.modern_industrialization.assembler(32, 200)
 event.recipes.modern_industrialization.assembler(32, 200)
 .itemIn("32x modern_industrialization:chrome_vanadium_steel_blade")
 .itemIn("8x modern_industrialization:polytetrafluoroethylene_plate")
-.itemIn("8x roll_mod:standard_chip_pmic")
+.itemIn("8x #roll_mod:pmic_chips")
 .itemIn("2x modern_industrialization:digital_circuit")
 .itemIn("1x roll_mod:amethyst_oscillator")
 .itemIn("1x roll_mod:lapotron_battery_t1")
@@ -3140,7 +3138,7 @@ event.recipes.modern_industrialization.assembler(32, 200)
 
 event.recipes.modern_industrialization.assembler(32, 200)
 .itemIn("32x modern_industrialization:osmiridium_curved_plate")
-.itemIn("16x roll_mod:standard_chip_pmic")
+.itemIn("16x #roll_mod:pmic_chips")
 .itemIn("8x modern_industrialization:ruthenium_plate")
 .itemIn("4x modern_industrialization:cooling_cell")
 .itemIn("2x modern_industrialization:processing_unit")
@@ -3192,7 +3190,7 @@ event.recipes.modern_industrialization.assembler(32, 200)
 .itemIn("4x modern_industrialization:large_advanced_motor")
 .itemIn("1x modern_industrialization:incoloy_machine_casing_pipe")
 //.itemIn("1x roll_mod:research_high_efficiency_steam_turbine", 0.0 ) //todo: add this when research is 
-.itemOut("1x modern_industrialization:high_efficiency_steam_turbine");
+.itemOut("1x roll_mod:high_efficiency_steam_turbine");
 
 
 event.recipes.modern_industrialization.assembler(32, 100)
@@ -3237,7 +3235,7 @@ event.recipes.modern_industrialization.assembler(512, 100)
 event.recipes.modern_industrialization.assembler(512, 100)
 .itemIn("64x modern_industrialization:rhodium_fine_wire")
 .itemIn("8x roll_mod:smd_capacitor")
-.itemIn("8x roll_mod:standard_chip_pmic")
+.itemIn("8x #roll_mod:pmic_chips")
 .itemIn("4x roll_mod:smd_diode")
 .itemIn("2x roll_mod:emitter")
 .itemIn("2x roll_mod:sensor")
@@ -3415,7 +3413,7 @@ event.recipes.modern_industrialization.assembler(256, 500)
   .itemIn("8x modern_industrialization:tunstensteel_plate")
   .itemIn("4x modern_industrialization:quantum_circuit")
   .itemIn("3x modern_industrialization:osmiridium_gear")
-  .itemIn("2x roll_mod:carbon_mesh")
+  .itemIn("2x roll_mod:boron_epoxy_plate")
   .itemOut("1x roll_mod:nose_mk3")
 
 event.recipes.modern_industrialization.assembler(256, 500)
@@ -3543,7 +3541,7 @@ event.recipes.modern_industrialization.assembler(32, 200)
   .itemOut("1x roll_mod:crop_manager_hv")
 
 event.recipes.modern_industrialization.assembler(32, 200)
-  .itemIn("32x roll_mod:standard_chip_pmic")
+  .itemIn("32x #roll_mod:pmic_chips")
   .itemIn("6x modern_industrialization:ruthenium_plate")
   .itemIn("4x modern_industrialization:advanced_motor")
   .itemIn("3x roll_mod:lapotron_large_crystal")
@@ -3556,4 +3554,134 @@ event.recipes.modern_industrialization.assembler(32, 200)
   .itemIn("4x roll_mod:boron_fiber")
   .fluidIn("250x modern_industrialization:epoxy")
   .itemOut("1x roll_mod:boron_epoxy_plate")
+
+// XP-модуль реактора
+event.recipes.modern_industrialization.assembler(2, 200)
+  .itemIn("6x minecraft:experience_bottle")
+  .itemIn("1x roll_mod:lapotron_battery_t1")
+  .itemIn("8x roll_mod:carbon_mesh")
+  .itemIn("4x modern_industrialization:electronic_circuit")
+  .itemOut("1x roll_mod:xp_reactor_module")
+
+// Сканери руд: кожен наступний робиться з попереднього
+;[
+    ['mv', 'lv', 32,  'electronic_circuit', 'advanced_machine_hull',        'aluminum_plate',        'electrum_fine_wire',  'roll_mod:energium_battery'],
+    ['hv', 'mv', 64,  'digital_circuit',    'turbo_machine_hull',           'stainless_steel_plate', 'annealed_copper_wire', 'roll_mod:lapotron_battery_t1'],
+    ['ev', 'hv', 128, 'processing_unit',    'highly_advanced_machine_hull', 'osmiridium_plate',      'platinum_fine_wire',  'roll_mod:lapotron_battery_t2']
+].forEach(([tier, previous, eu, circuit, hull, plate, wire, battery]) => {
+    event.recipes.modern_industrialization.assembler(eu, 400)
+      .itemIn(`1x roll_mod:${previous}_ore_scanner`)
+      .itemIn(`2x modern_industrialization:${circuit}`)
+      .itemIn(`1x modern_industrialization:${hull}`)
+      .itemIn(`4x modern_industrialization:${plate}`)
+      .itemIn(`4x modern_industrialization:${wire}`)
+      .itemIn(`1x ${battery}`)
+      .itemIn("1x #roll_mod:pmic_chips")
+      .itemOut(`1x roll_mod:${tier}_ore_scanner`)
+})
+
+// Люки й шлюзи roll_mod рівня IV — як у Modern Industrialization: корпус + воронка (шлюз) або бак (люк),
+// асемблер (8 EU/t, 200 тіків) і розбирання в розпаковувачі.
+;[['item', 'minecraft:hopper'], ['fluid', 'modern_industrialization:osmiridium_tank']].forEach(([kind, part]) => {
+    ;['input', 'output'].forEach(side => {
+        event.recipes.modern_industrialization.assembler(8, 200)
+          .itemIn(`1x ${part}`)
+          .itemIn("1x modern_industrialization:quantum_machine_hull")
+          .itemOut(`1x roll_mod:iv_${kind}_${side}_hatch`)
+        event.recipes.modern_industrialization.unpacker(2, 200)
+          .itemIn(`1x roll_mod:iv_${kind}_${side}_hatch`)
+          .itemOut("1x modern_industrialization:quantum_machine_hull")
+          .itemOut(`1x ${part}`)
+    })
+})
+
+// Мульти-рідинні люки: 4 звичайні люки свого рівня
+const multiFluidHatches = [
+    ['lv', 'steel', 'analog_circuit', 16],
+    ['mv', 'advanced', 'electronic_circuit', 32],
+    ['hv', 'turbo', 'digital_circuit', 64],
+    ['ev', 'highly_advanced', 'processing_unit', 128]
+]
+
+multiFluidHatches.forEach(([tier, miTier, circuit, eu]) => {
+    ['input', 'output'].forEach(side => {
+        event.recipes.modern_industrialization.assembler(eu, 200)
+          .itemIn(`4x modern_industrialization:${miTier}_fluid_${side}_hatch`)
+          .itemIn(`2x modern_industrialization:${circuit}`)
+          .itemIn("4x modern_industrialization:fluid_pipe")
+          .itemOut(`1x roll_mod:${tier}_multi_fluid_${side}_hatch`)
+    })
+})
+
+;['input', 'output'].forEach(side => {
+    event.recipes.modern_industrialization.assembler(256, 200)
+      .itemIn(`4x roll_mod:iv_fluid_${side}_hatch`)
+      .itemIn("2x modern_industrialization:quantum_circuit")
+      .itemIn("4x modern_industrialization:fluid_pipe")
+      .itemOut(`1x roll_mod:iv_multi_fluid_${side}_hatch`)
+
+    // ME люки й шлюзи — рівня MV (корпус «advanced»), тож з MV люка свого виду + інтерфейс AE2
+    ;[['item', 'modern_industrialization:advanced_item'], ['fluid', 'modern_industrialization:advanced_fluid'],
+      ['mixed', 'yet_another_industrialization:advanced_mixed']].forEach(([kind, base]) => {
+        event.recipes.modern_industrialization.assembler(32, 200)
+          .itemIn(`1x ${base}_${side}_hatch`)
+          .itemIn("1x ae2:interface")
+          .itemIn("2x ae2:engineering_processor")
+          .itemIn("2x ae2:logic_processor")
+          .itemOut(`1x roll_mod:me_${kind}_${side}_hatch`)
+    })
+})
+
+// Метеоритні кібер-кінцівки
+;['rightarm', 'leftarm', 'rightleg', 'leftleg'].forEach(limb => {
+    event.recipes.modern_industrialization.assembler(32, 400)
+      .itemIn(`1x createcybernetics:basecyberware_${limb}`)
+      .itemIn("1x roll_mod:meteorite_metal_block")
+      .itemIn("2x roll_mod:meteorite_metal_large_plate")
+      .itemIn("4x roll_mod:meteorite_metal_rod")
+      .itemIn("4x modern_industrialization:electrum_fine_wire")
+      .itemOut(`1x roll_mod:basecyberware_${limb}_meteorite_metal`)
+})
+
+// Баки Sophisticated Storage (асемблерні версії; вміст не зберігається)
+event.recipes.modern_industrialization.assembler(8, 200)
+  .itemIn("1x modern_industrialization:iron_tank")
+  .itemIn("4x modern_industrialization:iron_plate")
+  .itemIn("4x modern_industrialization:iron_rod")
+  .itemOut("1x sophisticatedstorage:tank")
+
+;[
+    ['copper_tank', 'tank', 'bronze_plate', 8],
+    ['iron_tank', 'copper_tank', 'steel_plate', 16],
+    ['gold_tank', 'iron_tank', 'aluminum_plate', 32],
+    ['diamond_tank', 'gold_tank', 'stainless_steel_plate', 64],
+    ['netherite_tank', 'diamond_tank', 'titanium_plate', 128]
+].forEach(([tank, previous, plate, eu]) => {
+    event.recipes.modern_industrialization.assembler(eu, 200)
+      .itemIn(`1x sophisticatedstorage:${previous}`)
+      .itemIn(`8x modern_industrialization:${plate}`)
+      .itemOut(`1x sophisticatedstorage:${tank}`)
+})
+
+event.recipes.modern_industrialization.assembler(16, 200)
+    .itemIn("1x createcybernetics:wetware_sculkheart")
+    .itemIn("6x modern_industrialization:digital_circuit")
+    .itemIn("2x modern_industrialization:advanced_pump")
+    .itemIn("2x minecraft:echo_shard")
+    .itemIn("2x roll_mod:skulk_spores")
+    .itemIn("8x modern_industrialization:annealed_copper_fine_wire")
+    .fluidIn("1000x roll_mod:sculk")
+    .itemOut("1x roll_mod:heartupgrade_sculk_regeneration");
+
+// EV теплиця (roll_mod)
+event.recipes.modern_industrialization.assembler(64, 400)
+  .itemIn("1x modern_industrialization:highly_advanced_machine_hull")
+  .itemIn("2x roll_mod:hydroponic_garden_bed")
+  .itemIn("4x modern_industrialization:processing_unit")
+  .itemIn("2x modern_industrialization:large_advanced_motor")
+  .itemIn("2x modern_industrialization:advanced_pump")
+  .itemIn("8x modern_industrialization:titanium_plate")
+  .itemIn("4x #c:glass_blocks")
+  .itemOut("1x roll_mod:ev_greenhouse")
+
 })

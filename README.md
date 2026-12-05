@@ -14,7 +14,6 @@ server_scripts/
       ad_astra/
       extendedcrafting/
       farmersdelight/
-      functionalstorage/
       modern_industrialization/
       railcraft/
       roll_mod/

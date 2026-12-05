@@ -14,22 +14,16 @@ ServerEvents.tags('item', event => {
         'sophisticatedbackpacks:netherite_backpack'
     ]);
     
-    event.add('functionalstorage:drawer_storage_denylist', [
-        '#sophisticatedbackpacks:backpacks',
-        '#c:shulker_boxes',
-        '#functionalstorage:drawer',
-        '#modern_industrialization:barrels',
-        'functionalstorage:compacting_drawer',
-        'functionalstorage:compacting_framed_drawer',
-        'functionalstorage:simple_compacting_drawer',
-        'functionalstorage:framed_simple_compacting_drawer'
-    ]);
-
     event.add('roll_mod:battaries_tier_one', [
         "roll_mod:primitive_battery",
         "modern_industrialization:redstone_battery",
     ]);
     
+    event.add('roll_mod:pmic_chips', [
+        'roll_mod:standard_chip_pmic',
+        'roll_mod:blue_chip_pmic'
+    ]);
+
     event.add('roll_mod:battaries_tier_three', [
         "roll_mod:bismuth_lithium_battery",
         "modern_industrialization:sodium_battery",
@@ -97,7 +91,6 @@ ServerEvents.tags('item', event => {
         event.add('c:tools', item);
         event.add('minecraft:enchantable/vanishing', item);
         event.add('minecraft:breaks_decorated_pots', item);
-        event.add('functionalstorage:armory_cabinet_insertable', item);
         event.add('minecraft:enchantable/durability', item);
         event.add('c:enchantables', item);
         event.add('minecraft:enchantable/sharp_weapon', item);
@@ -468,5 +461,44 @@ ServerEvents.tags('item', event => {
         'modern_industrialization:niobium_titanium_alloy_rod',
         'modern_industrialization:rhodium_plated_palladium_rod',
         'modern_industrialization:chrome_vanadium_steel_rod',
+    ]);
+
+    // Апгрейди рівня Sophisticated Storage
+    event.add('roll_mod:storage_tier_upgrades', [
+        'sophisticatedstorage:basic_tier_upgrade',
+        'sophisticatedstorage:basic_to_copper_tier_upgrade',
+        'sophisticatedstorage:basic_to_iron_tier_upgrade',
+        'sophisticatedstorage:basic_to_gold_tier_upgrade',
+        'sophisticatedstorage:basic_to_diamond_tier_upgrade',
+        'sophisticatedstorage:basic_to_netherite_tier_upgrade',
+        'sophisticatedstorage:copper_to_iron_tier_upgrade',
+        'sophisticatedstorage:copper_to_gold_tier_upgrade',
+        'sophisticatedstorage:copper_to_diamond_tier_upgrade',
+        'sophisticatedstorage:copper_to_netherite_tier_upgrade',
+        'sophisticatedstorage:iron_to_gold_tier_upgrade',
+        'sophisticatedstorage:iron_to_diamond_tier_upgrade',
+        'sophisticatedstorage:iron_to_netherite_tier_upgrade',
+        'sophisticatedstorage:gold_to_diamond_tier_upgrade',
+        'sophisticatedstorage:gold_to_netherite_tier_upgrade',
+        'sophisticatedstorage:diamond_to_netherite_tier_upgrade'
+    ]);
+
+    // Апгрейди рівня баків roll_mod
+    event.add('roll_mod:tank_tier_upgrades', [
+        'roll_mod:basic_to_copper_tank_upgrade',
+        'roll_mod:basic_to_iron_tank_upgrade',
+        'roll_mod:basic_to_gold_tank_upgrade',
+        'roll_mod:basic_to_diamond_tank_upgrade',
+        'roll_mod:basic_to_netherite_tank_upgrade',
+        'roll_mod:copper_to_iron_tank_upgrade',
+        'roll_mod:copper_to_gold_tank_upgrade',
+        'roll_mod:copper_to_diamond_tank_upgrade',
+        'roll_mod:copper_to_netherite_tank_upgrade',
+        'roll_mod:iron_to_gold_tank_upgrade',
+        'roll_mod:iron_to_diamond_tank_upgrade',
+        'roll_mod:iron_to_netherite_tank_upgrade',
+        'roll_mod:gold_to_diamond_tank_upgrade',
+        'roll_mod:gold_to_netherite_tank_upgrade',
+        'roll_mod:diamond_to_netherite_tank_upgrade'
     ]);
 });

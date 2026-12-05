@@ -3,6 +3,54 @@ ServerEvents.recipes(event => {
     event.custom({
         type: 'extendedcrafting:shaped_table',
         pattern: [
+            "SSSSSSSSS",
+            "SQQQQQQQS",
+            "SQABCDEQS",
+            "SQFGHIJQS",
+            "SQKLMNOQS",
+            "SQPRTUVQS",
+            "SQWXYZ1QS",
+            "SQQQQQQQS",
+            "SSSSSSSSS"
+        ],
+        key: {
+            "S": { item: "yet_another_industrialization:singularity_block" },
+            "Q": { item: "modern_industrialization:quantum_circuit" },
+            "A": { item: "roll_mod:speed_module_v" },
+            "B": { item: "roll_mod:hot_titanium_gum" },
+            "C": { item: "advanced_ae:quantum_helmet" },
+            "D": { item: "yet_another_industrialization:ultradense_metal_ball_burger" },
+            "E": { item: "roll_mod:damage_module_v" },
+            "F": { item: "roll_mod:very_nutritious_candy" },
+            "G": { item: "ad_astra:tier_3_rocket" },
+            "H": { item: "advanced_ae:quantum_chestplate" },
+            "I": { item: "roll_mod:ultra_battery" },
+            "J": { item: "modern_industrialization:nuclear_reactor" },
+            "K": { item: "modern_industrialization:quantum_barrel" },
+            "L": { item: "roll_mod:iv_modular_saber" },
+            "M": { item: "advanced_ae:auto_feeding_card" },
+            "N": { item: "roll_mod:iv_modular_drill" },
+            "O": { item: "modern_industrialization:quantum_tank" },
+            "P": { item: "roll_mod:solar_panel_15" },
+            "R": { item: "modern_industrialization:fusion_reactor" },
+            "T": { item: "advanced_ae:quantum_leggings" },
+            "U": { item: "modern_industrialization:plasma_turbine" },
+            "V": { item: "brewinandchewin:fiery_fondue_pot" },
+            "W": { item: "roll_mod:irradiation_module_iii" },
+            "X": { item: "tide:enchanted_golden_apple_bobber" },
+            "Y": { item: "advanced_ae:quantum_boots" },
+            "Z": { item: "roll_mod:uranium_mush" },
+            "1": { item: "roll_mod:beheading_module_iii" }
+        },
+        result: {
+            id: "roll_mod:nonub",
+            count: 1
+        }
+    })
+    
+    event.custom({
+        type: 'extendedcrafting:shaped_table',
+        pattern: [
             "Y   Y   Y",
             " YYYYYYY ",
             " YGYYYGY ",

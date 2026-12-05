@@ -561,4 +561,40 @@ event.recipes.modern_industrialization.chemical_reactor(128, 100)
           "mi_tweaks:voltage": {
             "voltage": "ev"
           }});
+
+event.recipes.modern_industrialization.chemical_reactor(32, 400)
+.fluidIn("500x modern_industrialization:benzene")
+.fluidIn("250x modern_industrialization:chlorine")
+.fluidIn("250x modern_industrialization:ammonia")
+.itemIn("1x #c:dusts/salt")
+.fluidOut("500x modern_industrialization:adrenaline")
+
+event.recipes.modern_industrialization.chemical_reactor(32, 200)
+.itemIn("4x minecraft:sculk")
+.fluidIn("500x sophisticatedcore:xp_still")
+.fluidIn("500x modern_industrialization:sulfuric_acid")
+.fluidOut("500x roll_mod:sculk")
+    
+event.recipes.modern_industrialization.chemical_reactor(32, 300)
+.fluidIn("500x modern_industrialization:phenol")
+.fluidIn("1000x modern_industrialization:chlorine")
+.fluidIn("500x modern_industrialization:acetic_acid")
+.fluidOut("1000x roll_mod:herbicide_tier_2")
+.fluidOut("1000x modern_industrialization:hydrochloric_acid")
+.registeredCondition({
+          "mi_tweaks:voltage": {
+            "voltage": "mv"
+          }})
+
+event.recipes.modern_industrialization.chemical_reactor(128, 400)
+.fluidIn("500x modern_industrialization:methanol")
+.fluidIn("500x modern_industrialization:ammonia")
+.fluidIn("500x extended_industrialization:phosphoric_acid")
+.itemIn("1x modern_industrialization:phosphorus_dust")
+.fluidOut("1000x roll_mod:herbicide_tier_3")
+.fluidOut("500x minecraft:water")
+.registeredCondition({
+          "mi_tweaks:voltage": {
+            "voltage": "hv"
+          }})
 })

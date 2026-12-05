@@ -1,5 +1,17 @@
 ServerEvents.recipes(event => {
 
+;[['item', 'minecraft:hopper'], ['fluid', 'modern_industrialization:osmiridium_tank']].forEach(([kind, part]) => {
+    event.shaped(`roll_mod:iv_${kind}_input_hatch`, ['U', 'V'], { U: part, V: 'modern_industrialization:quantum_machine_hull' })
+    event.shaped(`roll_mod:iv_${kind}_output_hatch`, ['U', 'V'], { U: 'modern_industrialization:quantum_machine_hull', V: part })
+})
+
+event.shaped("ae2:entropy_manipulator", ["  A", " BC", "DC "], {
+    A: "ae2:fluix_block",
+    B: "ae2:energy_cell",
+    C: "modern_industrialization:aluminum_wire",
+    D: "modern_industrialization:aluminum_rod"
+});
+
 event.shaped(
     Item.of('railcraft:tunnel_bore'),
     [
@@ -57,35 +69,11 @@ event.shaped(
         B: 'modern_industrialization:advanced_pump',
         A: 'modern_industrialization:digital_circuit',
         C: 'modern_industrialization:cupronickel_wire_magnetic',
-        D: 'modern_industrialization:pyrolyse_oven'
+        D: 'roll_mod:pyrolyse_oven'
     }
 )
 
-event.shaped(
-    Item.of('roll_mod:iv_fluid_input_hatch'),
-    [
-        'A  ',
-        'B  ',
-        '   '
-    ],
-    {
-        A: 'modern_industrialization:osmiridium_tank',
-        B: 'modern_industrialization:quantum_machine_hull'
-    }
-)
 
-event.shaped(
-    Item.of('roll_mod:iv_fluid_input_hatch'),
-    [
-        'B  ',
-        'A  ',
-        '   '
-    ],
-    {
-        A: 'modern_industrialization:osmiridium_tank',
-        B: 'modern_industrialization:quantum_machine_hull'
-    }
-)
 
 event.shaped(
     Item.of('hostile_neural_industrialization:prediction_machine_casing'),
@@ -100,29 +88,7 @@ event.shaped(
     }
 )
 
-event.shaped(
-    Item.of('roll_mod:iv_fluid_input_hatch'),
-    [
-        ' A ',
-        '   ',
-        '   '
-    ],
-    {
-        A: 'roll_mod:iv_fluid_output_hatch'
-    }
-)
 
-event.shaped(
-    Item.of('roll_mod:iv_fluid_output_hatch'),
-    [
-        '   ',
-        ' A ',
-        '   '
-    ],
-    {
-        A: 'roll_mod:iv_fluid_input_hatch'
-    }
-)
 
 event.shaped(
     Item.of('roll_mod:highly_advanced_distillery'),
@@ -252,7 +218,7 @@ event.shaped(
         A: 'modern_industrialization:tunstensteel_machine_casing_pipe',
         B: 'modern_industrialization:processing_unit',
         C: 'modern_industrialization:highly_advanced_machine_hull',
-        D: 'modern_industrialization:pyrolyse_oven'
+        D: 'roll_mod:pyrolyse_oven'
     }
 )
     
@@ -1109,7 +1075,7 @@ event.shaped(
 )
 
 event.shaped(
-    Item.of('roll_mod:black_steel_blockogriz').enchant('minecraft:efficiency', 4),
+    Item.of('roll_mod:black_steel_blockogriz'),
     [
         'ABC',
         ' D ',
@@ -1139,7 +1105,7 @@ event.shaped(
 )
 
 event.shaped(
-    Item.of('roll_mod:bismuth_bronze_blockogriz').enchant('minecraft:efficiency', 2).enchant('minecraft:unbreaking', 1),
+    Item.of('roll_mod:bismuth_bronze_blockogriz'),
     [
         'ABC',
         ' D ',
@@ -1154,7 +1120,7 @@ event.shaped(
 )
 
 event.shaped(
-    Item.of('roll_mod:black_bronze_blockogriz').enchant('minecraft:fortune', 1),
+    Item.of('roll_mod:black_bronze_blockogriz'),
     [
         'ABC',
         ' D ',
@@ -1734,7 +1700,7 @@ event.shaped(
 
 
   event.shaped(
-    Item.of('modern_industrialization:pyrolyse_oven', 1),[
+    Item.of('roll_mod:pyrolyse_oven', 1),[
       'CAC',
       'DBD',
       'CAC',
@@ -1886,7 +1852,7 @@ event.shaped(
     {
         B: 'modern_industrialization:bronze_gear',
         D: 'minecraft:chiseled_bookshelf',
-        C: 'minecraft:waxed_copper_bulb',
+        C: 'modern_industrialization:item_pipe',
         A: 'roll_mod:treated_plate'
     }
   )
@@ -3402,6 +3368,257 @@ event.shaped(
     ],
     {
         A: 'modern_industrialization:netherite_rod'
+    }
+)
+
+event.shaped(
+    Item.of('roll_mod:electric_fishing_rod'),
+    [
+        ' AB',
+        'ABC',
+        'BD '
+    ],
+    {
+        A: 'roll_mod:carbon_mesh',
+        B: 'modern_industrialization:annealed_copper_wire',
+        C: 'roll_mod:carbon_fiber_rod',
+        D: 'modern_industrialization:advanced_motor'
+    }
+)
+
+event.shaped(
+    Item.of('roll_mod:meteorite_metal_fishing_rod'),
+    [
+        '  A',
+        ' AB',
+        'CD '
+    ],
+    {
+        A: 'roll_mod:meteorite_metal_rod',
+        B: 'minecraft:fishing_rod',
+        C: 'roll_mod:meteorite_metal_plate',
+        D: 'minecraft:string'
+    }
+)
+
+event.shaped(
+    Item.of('roll_mod:meteorite_hook'),
+    [
+        '  A',
+        'B B',
+        ' B '
+    ],
+    {
+        A: 'roll_mod:meteorite_metal_ingot',
+        B: 'roll_mod:meteorite_metal_nugget'
+    }
+)
+
+event.shaped(
+    Item.of('roll_mod:lv_ore_scanner'),
+    [
+        'ABA',
+        'CDC',
+        'AEA'
+    ],
+    {
+        A: 'modern_industrialization:steel_plate',
+        B: 'minecraft:compass',
+        C: 'modern_industrialization:analog_circuit',
+        D: 'modern_industrialization:basic_machine_hull',
+        E: 'roll_mod:redstone_battery'
+    }
+)
+
+// Баки Sophisticated Storage
+event.shaped(
+    Item.of('sophisticatedstorage:tank'),
+    [
+        'ABA',
+        'BCB',
+        'ABA'
+    ],
+    {
+        A: 'modern_industrialization:iron_plate',
+        B: 'modern_industrialization:iron_rod',
+        C: 'modern_industrialization:iron_tank'
+    }
+)
+
+const sophisticatedTanks = [
+    ['copper_tank', 'tank', 'bronze_plate'],
+    ['iron_tank', 'copper_tank', 'steel_plate'],
+    ['gold_tank', 'iron_tank', 'aluminum_plate'],
+    ['diamond_tank', 'gold_tank', 'stainless_steel_plate'],
+    ['netherite_tank', 'diamond_tank', 'titanium_plate']
+]
+
+// Формат Sophisticated Storage: вміст бака зберігається при покращенні
+sophisticatedTanks.forEach(([tank, previous, plate]) => {
+    event.custom({
+        type: 'sophisticatedstorage:storage_tier_upgrade',
+        category: 'misc',
+        key: {
+            A: { item: `modern_industrialization:${plate}` },
+            B: { item: `sophisticatedstorage:${previous}` }
+        },
+        pattern: [
+            'AAA',
+            'ABA',
+            'AAA'
+        ],
+        result: { count: 1, id: `sophisticatedstorage:${tank}` }
+    })
+})
+
+event.shaped(
+    Item.of('sophisticatedstorage:pump_upgrade'),
+    [
+        'ABA',
+        'CDC',
+        'ABA'
+    ],
+    {
+        A: 'modern_industrialization:rubber_sheet',
+        B: 'modern_industrialization:bronze_water_pump',
+        C: 'minecraft:bucket',
+        D: 'sophisticatedstorage:upgrade_base'
+    }
+)
+
+// Формат Sophisticated Core: налаштування апгрейду зберігаються
+event.custom({
+    type: 'sophisticatedcore:upgrade_next_tier',
+    category: 'misc',
+    key: {
+        A: { item: 'modern_industrialization:rubber_sheet' },
+        B: { item: 'modern_industrialization:fluid_pipe' },
+        C: { item: 'sophisticatedstorage:pump_upgrade' },
+        D: { item: 'modern_industrialization:steel_water_pump' }
+    },
+    pattern: [
+        'ABA',
+        'BCB',
+        'ADA'
+    ],
+    result: { count: 1, id: 'sophisticatedstorage:advanced_pump_upgrade' }
+})
+
+event.custom({
+    type: 'sophisticatedcore:upgrade_next_tier',
+    category: 'misc',
+    key: {
+        A: { item: 'modern_industrialization:pump' },
+        B: { item: 'minecraft:experience_bottle' },
+        C: { item: 'minecraft:ender_eye' },
+        D: { item: 'sophisticatedstorage:advanced_pump_upgrade' }
+    },
+    pattern: [
+        'ABA',
+        'CDC',
+        'ABA'
+    ],
+    result: { count: 1, id: 'sophisticatedstorage:xp_pump_upgrade' }
+})
+
+event.shaped(
+    Item.of('roll_mod:meteorite_metal_block'),
+    [
+        'AAA',
+        'AAA',
+        'AAA'
+    ],
+    {
+        A: 'roll_mod:meteorite_metal_ingot'
+    }
+)
+
+// Апгрейди баків roll_mod: на 1 рівень — 8 пластин рівня навколо рідинної труби,
+// на кілька рівнів — поєднання послідовних апгрейдів
+const tankTiers = ['basic', 'copper', 'iron', 'gold', 'diamond', 'netherite']
+const tankTierPlates = {
+    copper: 'bronze_plate',
+    iron: 'steel_plate',
+    gold: 'aluminum_plate',
+    diamond: 'stainless_steel_plate',
+    netherite: 'titanium_plate'
+}
+
+// Rhino rejects const/let declared inside a loop body ("redeclaration of var"): each step is a function call instead.
+tankTiers.slice(0, -1).forEach((tierFrom, i) => {
+    let tierTo = tankTiers[i + 1]
+    event.shaped(
+        Item.of(`roll_mod:${tierFrom}_to_${tierTo}_tank_upgrade`),
+        [
+            'AAA',
+            'ABA',
+            'AAA'
+        ],
+        {
+            A: `modern_industrialization:${tankTierPlates[tierTo]}`,
+            B: 'modern_industrialization:fluid_pipe'
+        }
+    )
+})
+
+tankTiers.forEach((tierFrom, i) => {
+    tankTiers.forEach((tierTo, j) => {
+        if (j < i + 2) return
+        let steps = tankTiers.slice(i, j).map((tier, k) => `roll_mod:${tier}_to_${tankTiers[i + k + 1]}_tank_upgrade`)
+        event.shapeless(`roll_mod:${tierFrom}_to_${tierTo}_tank_upgrade`, steps)
+    })
+})
+
+// Етрій: декоративні блоки (за зразком Ad Astra)
+event.shaped(
+    Item.of('ad_astra:etrium_plateblock', 64),
+    [
+        'AAA',
+        'ABA',
+        'AAA'
+    ],
+    {
+        A: 'ad_astra:etrium_plate',
+        B: 'modern_industrialization:steel_rod'
+    }
+)
+
+event.shaped(
+    Item.of('ad_astra:etrium_panel', 64),
+    [
+        'ABA',
+        'BBB',
+        'ABA'
+    ],
+    {
+        A: 'ad_astra:etrium_plate',
+        B: 'ad_astra:etrium_ingot'
+    }
+)
+
+event.shaped(
+    Item.of('ad_astra:encased_etrium_block', 64),
+    [
+        'BBB',
+        'AAA',
+        'BBB'
+    ],
+    {
+        A: 'ad_astra:etrium_plate',
+        B: 'modern_industrialization:steel_ingot'
+    }
+)
+
+event.shaped(
+    Item.of('ad_astra:etrium_factory_block', 64),
+    [
+        'AAA',
+        'ABA',
+        'AAA'
+    ],
+    {
+        A: 'ad_astra:etrium_plate',
+        B: 'ad_astra:etrium_ingot'
     }
 )
 })

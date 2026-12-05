@@ -1,11 +1,11 @@
 ServerEvents.recipes(event => {
 
 event.recipes.modern_industrialization.circuit_assembler(4, 100)
-  .itemIn("2x modern_industrialization:titanium_large_plate")
   .itemIn("4x modern_industrialization:advanced_pump")
   .itemIn("4x modern_industrialization:processing_unit")
   .itemIn("2x modern_industrialization:titanium_64_large_plate")
   .itemIn("2x roll_mod:solar_panel_6")
+  .itemIn("3x roll_mod:sunnarium_glass_mk3")
   .itemIn("1x modern_industrialization:turbo_machine_hull")
   .fluidIn("500x modern_industrialization:moon_air")
   .biome("ad_astra:orbit")
@@ -271,7 +271,7 @@ event.recipes.modern_industrialization.circuit_assembler(64, 300)
 
 event.recipes.modern_industrialization.circuit_assembler(4, 100)
   .itemIn("4x roll_mod:redstone_tube")
-  .itemIn("2x roll_mod:standard_chip_pmic")
+  .itemIn("2x #roll_mod:pmic_chips")
   .itemIn("3x modern_industrialization:analog_circuit_board")
   .itemIn("4x modern_industrialization:capacitor")
   .fluidIn("100x modern_industrialization:soldering_alloy")
@@ -414,7 +414,7 @@ event.recipes.modern_industrialization.circuit_assembler(128, 600)
 .itemIn("16x modern_industrialization:osmiridium_plate")
 .itemIn("16x roll_mod:nether_star_plate")
 .itemIn("8x modern_industrialization:processing_unit")
-.itemIn("32x roll_mod:standard_chip_pmic")
+.itemIn("32x #roll_mod:pmic_chips")
 .fluidIn("200x modern_industrialization:cryofluid")
 .itemOut("1x roll_mod:lapotron_battery_t3")
   
@@ -597,20 +597,10 @@ event.recipes.modern_industrialization.circuit_assembler(32, 600)
 .itemIn("1x roll_mod:blue_wafer")
 .itemOut("16x modern_industrialization:op_amp")
 
-// 24 години реального часу: 24 * 60 * 60 * 20 = 1 728 000 тіків
-event.recipes.modern_industrialization.circuit_assembler(64, 1728000)
-.itemIn("1x advanced_ae:quantum_boots")
-.itemIn("1x advanced_ae:quantum_leggings")
-.itemIn("1x advanced_ae:quantum_chestplate")
-.itemIn("1x advanced_ae:quantum_helmet")
-.itemIn("1x roll_mod:iv_modular_drill")
-.itemIn("1x roll_mod:iv_modular_saber")
-.itemOut("1x roll_mod:nonub")
-
-
-
-
-
-
-
+event.recipes.modern_industrialization.circuit_assembler(32, 200)
+    .itemIn("1x modern_industrialization:aluminum_tank")
+    .itemIn("4x modern_industrialization:aluminum_plate")
+    .itemIn("2x modern_industrialization:electronic_circuit")
+    .fluidIn("1000x modern_industrialization:oxygen")
+    .itemOut("1x roll_mod:oxygen_tank_card");
 })

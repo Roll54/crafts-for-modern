@@ -24,7 +24,7 @@ event.smelting('modern_industrialization:tin_ingot', '#c:cassiterite_sand').xp(0
 event.smelting('modern_industrialization:zinc_ingot', '#roll_mod:ores/sphalerite').xp(0.35)
 event.smelting('1x modern_industrialization:tin_ingot', '#c:stannite').xp(0.35)
   
-event.smelting('4x modern_industrialization:bauxite_dust', 'roll_mod:raw_bauxite').xp(0.35)
+event.smelting('4x roll_mod:bauxite_dust', 'roll_mod:raw_bauxite').xp(0.35)
 event.smelting('2x minecraft:diamond', 'roll_mod:raw_diamond').xp(0.35)
 event.smelting('4x roll_mod:sulfur_dust', '#c:ores/sulfur').xp(0.35)
 })
