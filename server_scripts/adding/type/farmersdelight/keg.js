@@ -24,4 +24,11 @@ ServerEvents.recipes(event => {
       .experience(1)
       .id(`kubejs:fermenting/acetic_acid_from_${name}`)
   })
+
+  // Оцтова кислота з кега в скляну пляшку -> гербіцид 1-го рівня
+  keg.keg_pouring()
+    .fluidIn(Fluid.of('modern_industrialization:acetic_acid', 20))
+    .itemIn('minecraft:glass_bottle')
+    .itemOut('roll_mod:herbicide_tier_1')
+    .id('kubejs:keg_pouring/herbicide_tier_1_from_acetic_acid')
 })
