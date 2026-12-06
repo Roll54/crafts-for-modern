@@ -11,4 +11,24 @@ ServerEvents.recipes(event => {
     .fluidOut(Fluid.of('brewinandchewin:beer', 1000))
     .experience(1)
     .id('kubejs:fermenting/beer')
+
+  const alcohols = ['vodka', 'beer', 'rice_wine', 'egg_grog']
+
+  alcohols.forEach(name => {
+    keg.fermenting()
+      .itemIn('#c:dusts/salt')
+      .itemIn('2x modern_industrialization:yeast_tiny_dust')
+      .fluidIn(`brewinandchewin:${name}`, 1000)
+      .fluidOut(Fluid.of('modern_industrialization:acetic_acid', 1000))
+      .temperature(5)
+      .experience(1)
+      .id(`kubejs:fermenting/acetic_acid_from_${name}`)
+  })
+
+  // Оцтова кислота з кега у відро
+  keg.keg_pouring()
+    .fluidIn(Fluid.of('modern_industrialization:acetic_acid', 1000))
+    .itemIn('minecraft:bucket')
+    .itemOut('modern_industrialization:acetic_acid_bucket')
+    .id('kubejs:keg_pouring/acetic_acid_bucket')
 })
