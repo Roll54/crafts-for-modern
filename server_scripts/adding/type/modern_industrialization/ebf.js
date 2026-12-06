@@ -41,10 +41,6 @@ ServerEvents.recipes(event => {
 
 // Пил у рідини
 
-  event.recipes.modern_industrialization.blast_furnace(4, 100)
-  .itemIn("1x #c:dusts/redstone")
-  .fluidOut("90x modern_industrialization:molten_redstone")
-
   // Рідкий літій (температура плавлення ~180 °C)
   event.recipes.modern_industrialization.blast_furnace(8, 100)
   .itemIn("1x roll_mod:lithium_dust")
