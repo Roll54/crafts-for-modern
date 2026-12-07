@@ -14,7 +14,9 @@ ServerEvents.recipes(event => {
     event.remove({ output: 'roll_mod:netherite_steam_mining_drill' });
     event.remove({ output: 'easy_villagers:iron_farm' });
     event.remove({ output: 'easy_villagers:converter' });
-    
+    event.remove({ output: 'easy_villagers:auto_trader' });
+    event.remove({ output: 'easy_villagers:farmer' });
+   
     event.remove({ id: "modern_industrialization:vanilla_recipes/packer/glowstone_block" })
     event.remove({ id: "brewinandchewin:fermenting/mead_from_honey" })
     event.remove({ id: "brewinandchewin:fermenting/beer_from_water" })
