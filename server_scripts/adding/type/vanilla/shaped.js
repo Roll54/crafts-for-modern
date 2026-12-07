@@ -3544,7 +3544,6 @@ const tankTierPlates = {
     netherite: 'titanium_plate'
 }
 
-// Rhino rejects const/let declared inside a loop body ("redeclaration of var"): each step is a function call instead.
 tankTiers.slice(0, -1).forEach((tierFrom, i) => {
     let tierTo = tankTiers[i + 1]
     event.shaped(
@@ -3621,4 +3620,10 @@ event.shaped(
         B: 'ad_astra:etrium_ingot'
     }
 )
+event.shaped("easy_villagers:auto_trader", ["AAA", "ABA", "CDC"], {
+    A: "minecraft:glass_pane",
+    B: "modern_industrialization:advanced_machine_hull",
+    C: "modern_industrialization:robot_arm",
+    D: "modern_industrialization:netherite_large_plate"
+});
 })
