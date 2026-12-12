@@ -3684,4 +3684,17 @@ event.recipes.modern_industrialization.assembler(64, 400)
   .itemIn("4x #c:glass_blocks")
   .itemOut("1x roll_mod:ev_greenhouse")
 
+// Матриці передбачень (hostilenetworks)
+event.recipes.modern_industrialization.assembler(16, 200)
+    .itemIn("8x minecraft:glass_pane")
+    .itemIn("2x modern_industrialization:electronic_circuit")
+    .fluidIn("250x modern_industrialization:polyethylene")
+    .itemOut("32x hostilenetworks:prediction_matrix");
+
+event.recipes.modern_industrialization.assembler(16, 200)
+    .itemIn("8x minecraft:glass_pane")
+    .itemIn("2x modern_industrialization:electronic_circuit")
+    .fluidIn("250x modern_industrialization:polytetrafluoroethylene")
+    .itemOut("128x hostilenetworks:prediction_matrix");
+
 })
