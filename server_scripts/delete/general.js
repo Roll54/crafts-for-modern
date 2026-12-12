@@ -18,6 +18,9 @@ ServerEvents.recipes(event => {
     event.remove({ output: 'easy_villagers:farmer' });
    
     event.remove({ id: "modern_industrialization:vanilla_recipes/packer/glowstone_block" })
+
+    event.remove({ id: "styleoversubstance:garment_table" })
+    
     event.remove({ id: "brewinandchewin:fermenting/mead_from_honey" })
     event.remove({ id: "brewinandchewin:fermenting/beer_from_water" })
     
