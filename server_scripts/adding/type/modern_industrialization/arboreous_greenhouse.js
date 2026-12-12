@@ -5,7 +5,7 @@ ServerEvents.recipes(event => {
     // 1. РОСЛИНКИ З NO MAN'S LAND
     // ==========================================
     if (Platform.isLoaded('nomansland')) {
-        const nomanslandTrees = [
+        var nmlGreenhouseTrees = [
             { sapling: 'nomansland:autumnal_oak_sapling', leaves: 'nomansland:autumnal_oak_leaves', log: 'minecraft:oak_log', fruit: null, fruit_count: 0 },
             { sapling: 'nomansland:pine_sapling', leaves: 'nomansland:pine_leaves', log: 'minecraft:spruce_log', fruit: null, fruit_count: 0 },
             { sapling: 'nomansland:yellow_birch_sapling', leaves: 'nomansland:yellow_birch_leaves', log: 'minecraft:birch_log', fruit: null, fruit_count: 0 },
@@ -16,9 +16,9 @@ ServerEvents.recipes(event => {
             { sapling: 'nomansland:pale_cherry_sapling', leaves: 'nomansland:pale_cherry_leaves', log: 'minecraft:cherry_log', fruit: null, fruit_count: 0 }
         ];
 
-        nomanslandTrees.forEach(tree => {
-            const waterOutputs = [];
-            const distilledOutputs = [];
+        nmlGreenhouseTrees.forEach(tree => {
+            var waterOutputs = [];
+            var distilledOutputs = [];
 
             if (tree.fruit && tree.fruit_count > 0) {
                 waterOutputs.push({ amount: tree.fruit_count, item: tree.fruit });
@@ -72,7 +72,7 @@ ServerEvents.recipes(event => {
     // 2. РОСЛИНКИ З FRUITS DELIGHT
     // ==========================================
     if (Platform.isLoaded('fruitsdelight')) {
-        const fruitTrees = [
+        var fdGreenhouseTrees = [
             'bayberry',
             'kiwi',
             'fig',
@@ -87,9 +87,7 @@ ServerEvents.recipes(event => {
             'mangosteen'
         ];
 
-        // Цикл для стандартних фруктових дерев
-        fruitTrees.forEach(tree => {
-            // Звичайна вода
+        fdGreenhouseTrees.forEach(tree => {
             event.custom({
                 type: "yet_another_industrialization:arboreous_greenhouse",
                 duration: 1200,
@@ -111,7 +109,6 @@ ServerEvents.recipes(event => {
                 ]
             });
 
-            // Дистильована вода
             event.custom({
                 type: "yet_another_industrialization:arboreous_greenhouse",
                 duration: 1200,
@@ -134,8 +131,7 @@ ServerEvents.recipes(event => {
             });
         });
 
-        // --- Окремі рослини: Яблуня, Лимон, Чорниця ---
-        const specialFruitPlants = [
+        var fdSpecialPlants = [
             {
                 input: "fruitsdelight:apple_sapling",
                 fruit: "minecraft:apple",
@@ -168,8 +164,7 @@ ServerEvents.recipes(event => {
             }
         ];
 
-        specialFruitPlants.forEach(plant => {
-            // Звичайна вода
+        fdSpecialPlants.forEach(plant => {
             event.custom({
                 type: "yet_another_industrialization:arboreous_greenhouse",
                 duration: 1200,
@@ -191,7 +186,6 @@ ServerEvents.recipes(event => {
                 ]
             });
 
-            // Дистильована вода
             event.custom({
                 type: "yet_another_industrialization:arboreous_greenhouse",
                 duration: 1200,
