@@ -3609,7 +3609,13 @@ event.shaped(
         B: 'modern_industrialization:steel_ingot'
     }
 )
-
+event.shaped("styleoversubstance:garment_table", ["ABA", "CDC", "ACA"], {
+    A: "modern_industrialization:iron_plate",
+    B: "minecraft:shears",
+    C: "modern_industrialization:copper_wire",
+    D: "minecraft:loom"
+    }
+)
 event.shaped(
     Item.of('ad_astra:etrium_factory_block', 64),
     [
@@ -3622,6 +3628,7 @@ event.shaped(
         B: 'ad_astra:etrium_ingot'
     }
 )
+ 
 event.shaped("easy_villagers:auto_trader", ["AAA", "ABA", "CDC"], {
     A: "minecraft:glass_pane",
     B: "modern_industrialization:advanced_machine_hull",
