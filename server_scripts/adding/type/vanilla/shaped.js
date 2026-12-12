@@ -73,7 +73,9 @@ event.shaped(
     }
 )
 
-
+event.shaped("ultramarine:wooden_frame", ["AAA", "A A", "AAA"], {
+    A: "minecraft:stick"
+});
 
 event.shaped(
     Item.of('hostile_neural_industrialization:prediction_machine_casing'),
