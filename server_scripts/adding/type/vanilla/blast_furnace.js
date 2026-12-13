@@ -18,4 +18,5 @@ ServerEvents.recipes(event => {
     event.blasting('modern_industrialization:tin_ingot', '#c:cassiterite_sand').xp(0.35)
     event.blasting('modern_industrialization:zinc_ingot', '#roll_mod:ores/sphalerite').xp(0.35)
     event.blasting('1x modern_industrialization:tin_ingot', '#c:stannite').xp(0.35)
+    event.blasting('1x modern_industrialization:iridium_ingot', '#c:dusts/iridium').xp(0.35)
 })
