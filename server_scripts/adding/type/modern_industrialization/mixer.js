@@ -286,7 +286,7 @@ event.recipes.modern_industrialization.mixer(2, 400)
   .itemIn("1x #c:dusts/salt")
   .fluidOut("1000x roll_mod:herbicide_tier_1")
 
-event.recipes.modern_industrialization.mixer(32, 100)
+event.recipes.modern_industrialization.mixer(12, 600)
 .itemIn("6x modern_industrialization:annealed_copper_dust")
 .itemIn("4x modern_industrialization:niobium_titanium_alloy_dust")
 .itemIn("2x modern_industrialization:yttrium_dust")
