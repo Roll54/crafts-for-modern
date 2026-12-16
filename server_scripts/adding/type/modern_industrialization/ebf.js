@@ -344,4 +344,9 @@ event.recipes.modern_industrialization.blast_furnace(32, 1200)
 .itemIn("1x modern_industrialization:silicon_nugget")
 .itemOut("1x modern_industrialization:monocrystalline_silicon")
 
+event.recipes.modern_industrialization.blast_furnace(1024, 160)
+.itemIn("1x modern_industrialization:superconductor_dust")
+.fluidIn("500x modern_industrialization:xenon")
+.itemOut("1x modern_industrialization:superconductor_hot_ingot")
+
 })
