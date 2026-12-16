@@ -25,10 +25,10 @@ ServerEvents.recipes(event => {
       .id(`kubejs:fermenting/acetic_acid_from_${name}`)
   })
 
-  // Оцтова кислота з кега в скляну пляшку -> гербіцид 1-го рівня
+  // Оцтова кислота з кега у відро
   keg.keg_pouring()
-    .fluidIn(Fluid.of('modern_industrialization:acetic_acid', 20))
-    .itemIn('minecraft:glass_bottle')
-    .itemOut('roll_mod:herbicide_tier_1')
-    .id('kubejs:keg_pouring/herbicide_tier_1_from_acetic_acid')
+    .fluidIn(Fluid.of('modern_industrialization:acetic_acid', 1000))
+    .itemIn('minecraft:bucket')
+    .itemOut('modern_industrialization:acetic_acid_bucket')
+    .id('kubejs:keg_pouring/acetic_acid_bucket')
 })

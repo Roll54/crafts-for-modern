@@ -21,7 +21,8 @@ ServerEvents.recipes(event => {
         "extended_industrialization:ultimate_laser_drill",
         'extended_industrialization:nano_quantum_saber',
         'extended_industrialization:steam_farmer',
-        'extended_industrialization:electric_farmer'
+        'extended_industrialization:electric_farmer',
+        'extended_industrialization:processing_array'
     ];
 
     const modernRecipes = [

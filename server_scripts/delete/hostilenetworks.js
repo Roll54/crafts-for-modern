@@ -6,7 +6,6 @@ ServerEvents.recipes(event => {
         'hostilenetworks:data_center',
         'hostilenetworks:deep_learner',
         'hostilenetworks:blank_data_model',
-        'hostilenetworks:prediction_matrix',
         'hostile_neural_industrialization:electric_simulation_chamber',
         'hostile_neural_industrialization:large_loot_fabricator',
         'hostile_neural_industrialization:large_simulation_chamber',

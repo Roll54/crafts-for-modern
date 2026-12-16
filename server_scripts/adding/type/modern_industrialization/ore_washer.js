@@ -110,4 +110,20 @@ plantToOre(
   1
 )
 
+// Паровий рудопромивач: промивка пилу порід (сталевий, до 4 EU/t)
+const rockDustWashing = [
+  ['diorite_dust',   ['salt_dust', 'nickel_dust', 'saltpeter_dust']],
+  ['andesite_dust',  ['cassiterite_dust', 'yellow_limonite_dust', 'rock_salt_dust']],
+  ['granite_dust',   ['bauxite_dust', 'hematite_dust', 'lignite_coal_dust']],
+  ['basalt_dust',    ['chalcopyrite_dust', 'sphalerite_dust', 'trona_dust']],
+  ['end_stone_dust', ['olivine_dust', 'pyrolusite_dust', 'chromite_dust']]
+]
+
+rockDustWashing.forEach(([input, outputs]) => {
+  const r = event.recipes.modern_industrialization.steam_ore_washer(4, 200)
+    .itemIn(`1x roll_mod:${input}`)
+    .fluidIn("200x minecraft:water")
+  outputs.forEach(o => r.itemOut(`1x roll_mod:${o}`, 0.35))
+})
+
 })

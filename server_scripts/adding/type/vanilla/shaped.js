@@ -73,7 +73,9 @@ event.shaped(
     }
 )
 
-
+event.shaped("ultramarine:wooden_frame", ["AAA", "A A", "AAA"], {
+    A: "minecraft:stick"
+});
 
 event.shaped(
     Item.of('hostile_neural_industrialization:prediction_machine_casing'),
@@ -3544,7 +3546,6 @@ const tankTierPlates = {
     netherite: 'titanium_plate'
 }
 
-// Rhino rejects const/let declared inside a loop body ("redeclaration of var"): each step is a function call instead.
 tankTiers.slice(0, -1).forEach((tierFrom, i) => {
     let tierTo = tankTiers[i + 1]
     event.shaped(
@@ -3608,7 +3609,13 @@ event.shaped(
         B: 'modern_industrialization:steel_ingot'
     }
 )
-
+event.shaped("styleoversubstance:garment_table", ["ABA", "CDC", "ACA"], {
+    A: "modern_industrialization:iron_plate",
+    B: "minecraft:shears",
+    C: "modern_industrialization:copper_wire",
+    D: "minecraft:loom"
+    }
+)
 event.shaped(
     Item.of('ad_astra:etrium_factory_block', 64),
     [
@@ -3621,4 +3628,11 @@ event.shaped(
         B: 'ad_astra:etrium_ingot'
     }
 )
+ 
+event.shaped("easy_villagers:auto_trader", ["AAA", "ABA", "CDC"], {
+    A: "minecraft:glass_pane",
+    B: "modern_industrialization:advanced_machine_hull",
+    C: "modern_industrialization:robot_arm",
+    D: "modern_industrialization:netherite_large_plate"
+});
 })

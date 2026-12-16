@@ -3684,4 +3684,29 @@ event.recipes.modern_industrialization.assembler(64, 400)
   .itemIn("4x #c:glass_blocks")
   .itemOut("1x roll_mod:ev_greenhouse")
 
+// Матриці передбачень (hostilenetworks)
+event.recipes.modern_industrialization.assembler(16, 200)
+    .itemIn("8x minecraft:glass_pane")
+    .itemIn("2x modern_industrialization:electronic_circuit")
+    .fluidIn("250x modern_industrialization:polyethylene")
+    .itemOut("32x hostilenetworks:prediction_matrix");
+
+event.recipes.modern_industrialization.assembler(16, 200)
+    .itemIn("8x minecraft:glass_pane")
+    .itemIn("2x modern_industrialization:electronic_circuit")
+    .fluidIn("250x modern_industrialization:polytetrafluoroethylene")
+    .itemOut("128x hostilenetworks:prediction_matrix");
+
+event.recipes.modern_industrialization.assembler(16, 200)
+    .itemIn("1x modern_industrialization:polytetrafluoroethylene_large_plate")
+    .itemIn("1x roll_mod:diamond_alloy_large_plate")
+    .itemIn("4x modern_industrialization:electronic_circuit")
+    .itemOut("1x hostilenetworks:blank_data_model");
+
+event.recipes.modern_industrialization.assembler(16, 200)
+    .itemIn("8x modern_industrialization:netherite_plate")
+    .itemIn("1x roll_mod:redstone_battery")
+    .itemIn("4x modern_industrialization:electronic_circuit")
+    .itemIn("4x modern_industrialization:electrum_fine_wire")
+    .itemOut("1x hostilenetworks:deep_learner");
 })
