@@ -34,9 +34,6 @@ ServerEvents.recipes(event => {
         // Ultramarine
         'ultramarine:deepslate_jade_ore','ultramarine:magnesite_ore','ultramarine:small_jade_guardian_lion','ultramarine:jade_block',
         'ultramarine:jade_parts','ultramarine:jade_pendant','ultramarine:imperial_jade_seal','ultramarine:jade',
-        // Industrialization Overdrive: ME-люки
-        'industrialization_overdrive:me_fluid_input_hatch','industrialization_overdrive:me_fluid_output_hatch','industrialization_overdrive:me_mixed_output_hatch',
-        'industrialization_overdrive:me_mixed_input_hatch','industrialization_overdrive:me_item_output_hatch','industrialization_overdrive:me_item_input_hatch',
         // Railcraft
         'railcraft:creative_locomotive',
         'railcraft:steel_boots','railcraft:steel_axe','railcraft:steel_pickaxe','railcraft:steel_shovel','railcraft:steel_hoe',

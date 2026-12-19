@@ -308,15 +308,19 @@ const rollModHatchPairs = [
     ['hv_multi_fluid_input_hatch', 'hv_multi_fluid_output_hatch'],
     ['ev_multi_fluid_input_hatch', 'ev_multi_fluid_output_hatch'],
     ['iv_multi_fluid_input_hatch', 'iv_multi_fluid_output_hatch'],
-    ['iv_mixed_input_hatch', 'iv_mixed_output_hatch'],
-    ['me_item_input_hatch', 'me_item_output_hatch'],
-    ['me_fluid_input_hatch', 'me_fluid_output_hatch'],
-    ['me_mixed_input_hatch', 'me_mixed_output_hatch']
+    ['iv_mixed_input_hatch', 'iv_mixed_output_hatch']
 ]
 
 rollModHatchPairs.forEach(([input, output]) => {
     event.shapeless(`roll_mod:${output}`, [`roll_mod:${input}`])
     event.shapeless(`roll_mod:${input}`, [`roll_mod:${output}`])
+})
+
+;['item', 'fluid', 'mixed'].forEach(kind => {
+    const input = `industrialization_overdrive:me_${kind}_input_hatch`
+    const output = `industrialization_overdrive:me_${kind}_output_hatch`
+    event.shapeless(output, [input])
+    event.shapeless(input, [output])
 })
 
 // Змішані IV люки — як у YAI: предметний + рідинний люк

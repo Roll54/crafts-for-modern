@@ -3628,7 +3628,7 @@ multiFluidHatches.forEach(([tier, miTier, circuit, eu]) => {
           .itemIn("1x ae2:interface")
           .itemIn("2x ae2:engineering_processor")
           .itemIn("2x ae2:logic_processor")
-          .itemOut(`1x roll_mod:me_${kind}_${side}_hatch`)
+          .itemOut(`1x industrialization_overdrive:me_${kind}_${side}_hatch`)
     })
 })
 
