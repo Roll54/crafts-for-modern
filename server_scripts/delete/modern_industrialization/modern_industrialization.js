@@ -11,7 +11,6 @@ ServerEvents.recipes(event => {
         "modern_industrialization:quantum_leggings",
         "modern_industrialization:quantum_boots",
         "modern_industrialization:op_amp",
-        "modern_industrialization:magnetite_dust",
         "modern_industrialization:magnalium_ingot",
         "modern_industrialization:replicator",
         "modern_industrialization:quantum_circuit",

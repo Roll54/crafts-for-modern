@@ -8,7 +8,6 @@ ServerEvents.recipes(event => {
         "extendedae:machine_frame",
         "extendedae:ex_drive",
         "extendedae:drive_upgrade",
-        "extendedae:infinity_cell",
         "extendedae:crystal_assembler",
         "extendedae:ex_molecular_assembler",
         "extendedae:wireless_tool",
