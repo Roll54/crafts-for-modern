@@ -145,7 +145,7 @@ ServerEvents.recipes(event => {
         ore_name: "sunnarium_orthosilicate",
         input: "#c:ores/sunnarium_orthosilicate",
         main_multiplier: 2,
-        macerator_byproduct: "roll_mod:olivine_dust",
+        macerator_byproduct: "minecraft:glowstone_dust",
         centrifuge_byproduct: "roll_mod:sunnarium_sulfophosphoorthosilicate_dust",
         washer_byproduct: "roll_mod:flint_dust"
         },
@@ -154,7 +154,7 @@ ServerEvents.recipes(event => {
         ore_name: "sunnarium_sulfophosphoorthosilicate",
         input: "#c:ores/sunnarium_sulfophosphoorthosilicate",
         main_multiplier: 2,
-        macerator_byproduct: "roll_mod:sulfur_dust",
+        macerator_byproduct: "minecraft:glowstone_dust",
         centrifuge_byproduct: "roll_mod:apatite_dust",
         washer_byproduct: "roll_mod:sunnarium_orthosilicate_dust"
         },
