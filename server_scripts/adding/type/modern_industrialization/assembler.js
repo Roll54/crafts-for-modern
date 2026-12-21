@@ -3451,7 +3451,7 @@ event.recipes.modern_industrialization.assembler(32, 200)
   .itemOut("1x roll_mod:sensor")
 
   event.recipes.modern_industrialization.assembler(48, 400)
-  .itemIn("8x ad_astra:fan")
+  .itemIn("8x modern_industrialization:chrome_vanadium_steel_rotor")
   .itemIn("1x modern_industrialization:stainless_steel_tank")
   .itemIn("1x modern_industrialization:highly_advanced_machine_hull")
   .itemIn("8x modern_industrialization:advanced_motor")
