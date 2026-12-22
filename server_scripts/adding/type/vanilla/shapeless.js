@@ -1,6 +1,19 @@
 ServerEvents.recipes(event => {
 
 event.shapeless(
+    Item.of('roll_mod:mojito'),
+    [
+        'roll_mod:iceberg_mint_leaf',
+        'roll_mod:iceberg_mint_leaf',
+        'fruitsdelight:lemon_slice',
+        'minecraft:sugar',
+        'minecraft:ice',
+        'brewinandchewin:red_rum',
+        'minecraft:glass_bottle'
+    ]
+)
+
+event.shapeless(
     Item.of('extendedae:active_formation_plane'),
     [
         'extendedae:concurrent_processor',

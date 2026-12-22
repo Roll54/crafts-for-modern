@@ -15,6 +15,14 @@ ServerEvents.recipes(event => {
   event.recipes.modern_industrialization.centrifuge(8, 200)
   .itemIn("1x #minecraft:leaves")
   .fluidOut("300x modern_industrialization:plant_oil")
+
+  event.recipes.modern_industrialization.centrifuge(32, 400)
+  .itemIn("32x roll_mod:iceberg_mint_leaf")
+  .itemOut("5x minecraft:ice")
+  .itemOut("1x minecraft:packed_ice", 0.5)
+  .itemOut("1x minecraft:blue_ice", 0.05)
+  .itemOut("20x roll_mod:biomass")
+  .fluidOut("5x modern_industrialization:cryofluid", 0.05)
   
   event.recipes.modern_industrialization.centrifuge(32, 600)
   .fluidIn("1000x minecraft:lava")

@@ -23,6 +23,28 @@ event.custom({
 
 event.custom({
   type: 'farmersdelight:cooking',
+  container: {
+    id: 'minecraft:glass_bottle',
+    count: 1
+  },
+  experience: 0.5,
+  ingredients: [
+    { item: 'roll_mod:sulfur_berry' },
+    { item: 'roll_mod:sulfur_berry' },
+    { item: 'roll_mod:sulfur_berry' },
+    { item: 'roll_mod:sulfur_berry' },
+    { item: 'minecraft:sugar' },
+    { item: 'fruitsdelight:lemon_slice' }
+  ],
+  recipe_book_tab: 'drinks',
+  result: {
+    id: 'roll_mod:sulfur_jam',
+    count: 1
+  }
+})
+
+event.custom({
+  type: 'farmersdelight:cooking',
   experience: 0.1,
   ingredients: [
     { item: 'roll_mod:sulfur_berry' },
