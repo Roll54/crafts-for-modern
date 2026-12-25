@@ -144,6 +144,13 @@ ServerEvents.recipes(event => {
     event.recipes.modern_industrialization.assembler(16, 200)
       .itemIn("16x modern_industrialization:advanced_motor")
       .itemIn("16x modern_industrialization:enderium_plate")
+      .itemIn("16x modern_industrialization:platinum_wire")
+      .itemIn("1x modern_industrialization:electric_wiremill")
+      .itemOut("1x roll_mod:large_wiremill")
+
+    event.recipes.modern_industrialization.assembler(16, 200)
+      .itemIn("16x modern_industrialization:advanced_motor")
+      .itemIn("16x modern_industrialization:enderium_plate")
       .itemIn("8x modern_industrialization:enderium_rotor")
       .itemIn("16x modern_industrialization:platinum_wire")
       .itemIn("1x modern_industrialization:electric_mixer")

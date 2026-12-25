@@ -66,6 +66,7 @@ ServerEvents.recipes(event => {
 
   event.recipes.modern_industrialization.blast_furnace(256, 800)
   .itemIn("1x modern_industrialization:rhodium_plated_palladium_dust")
+  .itemIn("1x roll_mod:2_circuit", 0.0)
   .itemOut("1x modern_industrialization:rhodium_plated_palladium_hot_ingot")
 
   event.recipes.modern_industrialization.blast_furnace(128, 200)
@@ -291,7 +292,7 @@ event.recipes.modern_industrialization.blast_furnace(1024, 200)
 .fluidOut("1000x modern_industrialization:molten_sunnarium")
 
 event.recipes.modern_industrialization.blast_furnace(1024, 200)
-.itemIn("1x roll_mod:1_circuit", 0.0)
+.itemIn("1x roll_mod:2_circuit", 0.0)
 .itemIn("1x modern_industrialization:tungsten_dust")
 .fluidOut("1000x modern_industrialization:molten_tungsten")
 
