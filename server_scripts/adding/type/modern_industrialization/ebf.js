@@ -81,7 +81,8 @@ ServerEvents.recipes(event => {
   .itemIn("1x modern_industrialization:osmiridium_dust")
   .itemOut("1x modern_industrialization:osmiridium_hot_ingot")
 
-  event.recipes.modern_industrialization.blast_furnace(256, 200)
+  // 1024 EU/t: лише обертова подова піч.
+  event.recipes.modern_industrialization.blast_furnace(1024, 200)
   .itemIn("1x modern_industrialization:niobium_titanium_alloy_dust")
   .itemOut("1x modern_industrialization:niobium_titanium_alloy_hot_ingot")
 
@@ -110,12 +111,18 @@ event.recipes.modern_industrialization.blast_furnace(64, 400)
   .itemIn("4x modern_industrialization:carbon_dust")
   .itemOut("6x roll_mod:rutile_iron")
   
-  event.recipes.modern_industrialization.blast_furnace(128, 400)
-  .biome("ad_astra:orbit")
-  .itemIn("2x modern_industrialization:magnesium_dust")
-  .itemOut("1x modern_industrialization:titanium_hot_ingot")
-  .fluidIn("1000x modern_industrialization:titanium_tetrachloride")
-  .fluidOut("1500x modern_industrialization:magnesium_chloride")
+  // 512 EU/t вимагає вольфрамових котушок для обох способів виплавки титану.
+  event.recipes.modern_industrialization.blast_furnace(512, 400)
+    .biome("ad_astra:orbit")
+    .itemIn("2x modern_industrialization:magnesium_dust")
+    .fluidIn("1000x modern_industrialization:titanium_tetrachloride")
+    .itemOut("1x modern_industrialization:titanium_hot_ingot")
+    .fluidOut("1500x modern_industrialization:magnesium_chloride")
+
+  event.recipes.modern_industrialization.blast_furnace(512, 400)
+    .biome("ad_astra:orbit")
+    .itemIn("1x #c:dusts/titanium")
+    .itemOut("1x modern_industrialization:titanium_hot_ingot")
 
   event.recipes.modern_industrialization.blast_furnace(512, 500)
   .itemIn("20x roll_mod:raw_molybdenum")

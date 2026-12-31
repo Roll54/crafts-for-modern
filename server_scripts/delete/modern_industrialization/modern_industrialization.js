@@ -58,6 +58,11 @@ ServerEvents.recipes(event => {
         "modern_industrialization:materials/mixer/lubricant_oil",
         "modern_industrialization:materials/mixer/rubber_sheet_from_synthetic",
         "modern_industrialization:materials/electrolyzer/bauxite",
+        "modern_industrialization:materials/tungsten/craft/coil",
+        "modern_industrialization:materials/tungsten/assembler/coil",
+        "modern_industrialization:materials/tungsten/unpacker/coil",
+        "modern_industrialization:materials/blast_furnace/titanium_from_raw",
+        "modern_industrialization:materials/titanium/blast_furnace/dust",
         "modern_industrialization:materials/mixer/lubricant",
         "modern_industrialization:materials/ruthenium/smelting/dust_to_ingot_blasting",
         "modern_industrialization:materials/ruthenium/smelting/dust_to_ingot_smelting",
@@ -72,7 +77,6 @@ ServerEvents.recipes(event => {
     ];
 
     const modernPairs = [
-        { input: 'modern_industrialization:raw_titanium', output: 'modern_industrialization:titanium_hot_ingot' },
         { input: '#c:dusts/bauxite', output: 'modern_industrialization:titanium_tiny_dust' },
         { input: 'modern_industrialization:electrum_dust', output: 'modern_industrialization:electrum_ingot' },
         { input: 'modern_industrialization:silver_block', output: 'modern_industrialization:electrum_block' },

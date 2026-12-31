@@ -3031,6 +3031,12 @@ event.recipes.modern_industrialization.assembler(32, 1600)
 .itemIn("1x roll_mod:lapotron_battery_t1")
 .itemOut("1x roll_mod:multi_protecting_gravi_chestplate")
 
+// Вольфрамовий кабель потребує титану, тому перші котушки робимо з дроту.
+event.recipes.modern_industrialization.assembler(128, 400)
+  .itemIn("8x modern_industrialization:tungsten_wire")
+  .itemIn("2x modern_industrialization:platinum_plate")
+  .itemOut("1x modern_industrialization:tungsten_coil")
+
 event.recipes.modern_industrialization.assembler(32, 100)
 .itemIn("4x ae2:quartz_glass")
 .itemIn("2x modern_industrialization:tungsten_wire")

@@ -1,5 +1,9 @@
 ServerEvents.recipes(event => {
-  
+  event.recipes.modern_industrialization.unpacker(2, 800)
+    .itemIn("1x modern_industrialization:tungsten_coil")
+    .itemOut("8x modern_industrialization:tungsten_wire")
+    .itemOut("2x modern_industrialization:platinum_plate")
+
   event.recipes.modern_industrialization.unpacker(2, 100)
     .itemIn("1x extended_industrialization:nano_gravichestplate")
     .itemOut("1x extended_industrialization:nano_chestplate")
